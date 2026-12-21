@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Naturalclar&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 584, Total Commits  (last year) : 1423, Total PRs: 3033, Total Issues: 1188, Contributed to (last year): 9</desc>
+        <desc id="descId">Total Stars Earned: 584, Total Commits  (last year) : 1430, Total PRs: 3038, Total Issues: 1188, Contributed to (last year): 9</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 7.881576528689039;
+        stroke-dashoffset: 7.867034447497987;
       }
     }
   
